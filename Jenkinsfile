@@ -2,7 +2,7 @@ pipeline{
     agent any 
 
     environment {
-        VERCEL_TOKEN = credentiatls('vercel_token')
+        VERCEL_TOKEN = credentials('vercel_token')
     }
     stages{
         stage('Install'){
